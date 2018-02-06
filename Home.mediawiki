@@ -1,0 +1,4 @@
+MODELLAZIONE FORMA VASCA
+
+!https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/2forma.PNG!
+Si incomincia a modellare la figura partendo da una forma piana. Dalla modyfier list si seleziona Edit poly, dopodichè si lavora sui vertex estrudendo verso il basso per conferire al piano iniziale una forma conca 
