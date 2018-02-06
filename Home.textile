@@ -1,4 +1,4 @@
-MODELLAZIONE FORMA VASCA
+# MODELLAZIONE FORMA VASCA
 
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/2forma.PNG!
 Si incomincia a modellare la figura partendo da una forma piana. Dalla modyfier list si seleziona Edit poly, dopodichè si lavora sui vertex estrudendo verso il basso per conferire al piano iniziale una forma conca.
@@ -9,7 +9,7 @@ Si estrude verso il basso con il comando shift move per ricreare la base della v
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/3BASE.PNG! 
 Selezionando l'intero modello trmaite il comando Border e  usando il comando shell, si conferisce alla vasca lo spessore apposito.
 
-MODELLAZIONE BUCO 
+# MODELLAZIONE BUCO 
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/5TAPPO.PNG!
 Selezionando il comando border, con il comando shift r si aggiungono due loop verticali e due loop orizzontali in corrispondenza del centro della base della vasca.
 Si selezionano i vertici in diagonale a due a due e li si uniscono con il comando connect. Poi, si seleziona il vertice centrale e con il comando chamfer si viene a formare un ottagono. Per rendere la forma circolare, si seleziona l'intero bordo dell'ottagono e e si raggiunge il valore 1 del comando crease.
@@ -17,11 +17,11 @@ Si selezionano i vertici in diagonale a due a due e li si uniscono con il comand
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/6ELIMINALOOPSUPPORTOEMIGLIORAMAGLIA.PNG!
 Si eliminano i loop di supporto aggiuntivi e si migliora la maglia evitando la formazione di n-gons e unendo i vertici con il comando connect.
 
-MODELLAZIONE TAPPO
+# MODELLAZIONE TAPPO
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/7TAPPO.PNG!
 Seguendo la forma del buco appena modellato, col comando cilinder con side con valore 8 si sovrappone la nuova forma ad esso. Si passa ad editable poly e si ingrandisce la forma col comando scale.
 
-MODELLO COMPLETO VASCA
+# MODELLO COMPLETO VASCA
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/8TOTALE.PNG!
 Infine, dalla modyfier list si seleziona il comando turbosmooth e si porta l'iterazione a 3.
 
