@@ -1,10 +1,10 @@
 # MODELLAZIONE FORMA VASCA
 
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/2forma.PNG!
-Si incomincia a modellare la figura partendo da una forma piana. Dalla _modifier list_ si seleziona **edit poly**, dopodichè si lavora sui vertex estrudendo verso il basso per conferire al piano iniziale una forma conca.
+Si incomincia a modellare la figura partendo da una forma piana. Dalla _modifier list_ si seleziona **edit poly**, dopodichè si lavora sui _vertex_ estrudendo verso il basso per conferire al piano iniziale una forma conca.
 
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/4CAP.PNG!
-Si estrude verso il basso con il comando shift move per ricreare la base della vasca e, selezionando il comando border si usa il comando cap per chiudere la base con una faccia.
+Si estrude verso il basso con il comando **shift** e  **move** per ricreare la base della vasca e, selezionando il comando border si usa il comando cap per chiudere la base con una faccia.
 
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/3BASE.PNG! 
 Selezionando l'intero modello trmaite il comando Border e  usando il comando shell, si conferisce alla vasca lo spessore apposito.
