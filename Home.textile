@@ -1,4 +1,4 @@
-# MODELLAZIONE FORMA VASCA
+**MODELLAZIONE FORMA VASCA**
 
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/2forma.PNG!
 Si incomincia a modellare la figura partendo da una forma piana. Dalla _modifier list_ si seleziona **edit poly**, dopodichè si lavora sui _vertex_ estrudendo verso il basso per conferire al piano iniziale una forma conca.
@@ -9,7 +9,11 @@ Si estrude verso il basso con il comando **shift** e  **move** per ricreare la b
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/3BASE.PNG! 
 Selezionando il modello tramite il comando _border_ e  usando il comando **shell** , si conferisce alla vasca lo spessore apposito.
 
-# MODELLAZIONE BUCO 
+***
+
+
+**MODELLAZIONE BUCO** 
+
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/5TAPPO.PNG!
 Selezionando _border_, con il comando **shift r** si aggiungono due **loop** verticali e due **loop** orizzontali in corrispondenza del centro della base della vasca.
 Si selezionano i _vertex_ in diagonale a due a due e li si uniscono con il comando **connect**. Poi, si seleziona il vertice centrale e con il comando **chamfer** si viene a formare un ottagono. Per rendere la forma circolare, si seleziona l'intero bordo dell'ottagono e e si raggiunge il valore **1** del comando **crease**.
@@ -17,11 +21,19 @@ Si selezionano i _vertex_ in diagonale a due a due e li si uniscono con il coman
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/6ELIMINALOOPSUPPORTOEMIGLIORAMAGLIA.PNG!
 Si eliminano i loop di supporto aggiuntivi e si migliora la maglia evitando la formazione di n-gons e unendo i vertici con il comando **connect**.
 
-# MODELLAZIONE TAPPO
+***
+
+
+**MODELLAZIONE TAPPO**
+
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/7TAPPO.PNG!
 Seguendo la forma del buco appena modellato, selezionando **cilinder** con side con valore 8 si sovrappone la nuova forma ad esso. Si passa ad _editable poly_ e si ingrandisce la forma rispetto al buco della vasca col comando **scale**.
 
-# MODELLO COMPLETO VASCA
+***
+
+
+**MODELLO COMPLETO VASCA**
+
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/8TOTALE.PNG!
 Infine, dalla _modifier list_ si seleziona il comando **turbosmooth** e si porta l'iterazione a **3**.
 
