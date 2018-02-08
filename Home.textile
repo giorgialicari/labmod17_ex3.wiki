@@ -4,25 +4,25 @@
 Si incomincia a modellare la figura partendo da una forma piana. Dalla _modifier list_ si seleziona **edit poly**, dopodichè si lavora sui _vertex_ estrudendo verso il basso per conferire al piano iniziale una forma conca.
 
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/4CAP.PNG!
-Si estrude verso il basso con il comando **shift** e  **move** per ricreare la base della vasca e, selezionando il comando border si usa il comando cap per chiudere la base con una faccia.
+Si estrude verso il basso con il comando **shift** e  **move** per ricreare la base della vasca e, selezionando il comando border si usa il comando **cap** per chiudere la base con una faccia.
 
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/3BASE.PNG! 
-Selezionando l'intero modello trmaite il comando Border e  usando il comando shell, si conferisce alla vasca lo spessore apposito.
+Selezionando il modello tramite il comando _border_ e  usando il comando **shell** , si conferisce alla vasca lo spessore apposito.
 
 # MODELLAZIONE BUCO 
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/5TAPPO.PNG!
-Selezionando il comando border, con il comando shift r si aggiungono due loop verticali e due loop orizzontali in corrispondenza del centro della base della vasca.
-Si selezionano i vertici in diagonale a due a due e li si uniscono con il comando connect. Poi, si seleziona il vertice centrale e con il comando chamfer si viene a formare un ottagono. Per rendere la forma circolare, si seleziona l'intero bordo dell'ottagono e e si raggiunge il valore 1 del comando crease.
+Selezionando _border_, con il comando **shift r** si aggiungono due **loop** verticali e due **loop** orizzontali in corrispondenza del centro della base della vasca.
+Si selezionano i _vertex_ in diagonale a due a due e li si uniscono con il comando **connect**. Poi, si seleziona il vertice centrale e con il comando **chamfer** si viene a formare un ottagono. Per rendere la forma circolare, si seleziona l'intero bordo dell'ottagono e e si raggiunge il valore **1** del comando **crease**.
 
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/6ELIMINALOOPSUPPORTOEMIGLIORAMAGLIA.PNG!
-Si eliminano i loop di supporto aggiuntivi e si migliora la maglia evitando la formazione di n-gons e unendo i vertici con il comando connect.
+Si eliminano i loop di supporto aggiuntivi e si migliora la maglia evitando la formazione di n-gons e unendo i vertici con il comando **connect**.
 
 # MODELLAZIONE TAPPO
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/7TAPPO.PNG!
-Seguendo la forma del buco appena modellato, col comando cilinder con side con valore 8 si sovrappone la nuova forma ad esso. Si passa ad editable poly e si ingrandisce la forma col comando scale.
+Seguendo la forma del buco appena modellato, selezionando **cilinder** con side con valore 8 si sovrappone la nuova forma ad esso. Si passa ad _editable poly_ e si ingrandisce la forma rispetto al buco della vasca col comando **scale**.
 
 # MODELLO COMPLETO VASCA
 !https://github.com/giorgialicari/labmod17_ex3/blob/master/img/tutorial/8TOTALE.PNG!
-Infine, dalla modyfier list si seleziona il comando turbosmooth e si porta l'iterazione a 3.
+Infine, dalla _modifier list_ si seleziona il comando **turbosmooth** e si porta l'iterazione a **3**.
 
 
